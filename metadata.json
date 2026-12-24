@@ -1,0 +1,6 @@
+{
+  "name": "KUET Campus Odyssey",
+  "description": "Explore a real-world mapped 3D replica of Khulna University of Engineering & Technology with customizable student avatars, multiplayer voice chat, campus quests, and engineering puzzles.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
